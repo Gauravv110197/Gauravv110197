@@ -2,7 +2,7 @@
 
 ### 🎓 B.Tech ECE Student | 💻 C++ | 🧠 DSA | 🌐 Web Development | 🔌 Electronics & IoT
 
-I'm a first-year **Electronics & Communication Engineering (ECE)** student interested in **software development, problem solving, electronics, and embedded systems**. I enjoy learning new technologies, solving programming problems, and building practical projects that combine software with electronics.
+I'm a second-year **Electronics & Communication Engineering (ECE)** student interested in **software development, problem solving, electronics, and embedded systems**. I enjoy learning new technologies, solving programming problems, and building practical projects that combine software with electronics.
 
 ---
 
@@ -84,63 +84,6 @@ ECE → Digital Electronics → VLSI
 
 A collection of my **Data Structures & Algorithms solutions written in C++**, focused on improving my problem-solving and competitive programming skills.
 
-**Topics:**
-
-* Arrays
-* Strings
-* Binary Search
-* Linked List
-* Stack
-* Queue
-* Hashing
-* Sorting
-* Trees
-
-🔗 Repository: Coming Soon
-
----
-
-### 🌐 Portfolio Website
-
-My personal portfolio website showcasing my **skills, projects, learning journey, and achievements**.
-
-**Technologies:**
-HTML • CSS • JavaScript
-
-🔗 Live Demo: Coming Soon
-
----
-
-### 💰 Expense Tracker
-
-A web application for managing and tracking personal expenses.
-
-**Features:**
-
-* Add and delete expenses
-* Expense categories
-* Total expense calculation
-* Local storage
-* Responsive design
-
-**Technologies:**
-HTML • CSS • JavaScript
-
-🔗 Live Demo: Coming Soon
-
----
-
-### 🌡️ IoT Weather Station
-
-An IoT-based project designed to monitor environmental conditions such as **temperature and humidity** using sensors and a microcontroller.
-
-**Technologies:**
-ESP8266/ESP32 • Sensors • IoT • Web Dashboard
-
-🔗 Project: Coming Soon
-
----
-
 ## 🔬 ECE Interests
 
 I'm particularly interested in:
@@ -164,7 +107,6 @@ I'm actively practicing programming problems to improve my **DSA and competitive
 
 * 🟠 LeetCode
 * 🟡 CodeChef
-* 🟢 HackerRank
 
 My focus is on building strong fundamentals in:
 
@@ -188,8 +130,6 @@ My focus is on building strong fundamentals in:
 ## 📫 Connect With Me
 
 * 🐙 GitHub: [Gauravv110197](https://github.com/Gauravv110197)
-* 💼 LinkedIn: **Add your LinkedIn link here**
-* 🌐 Portfolio: **Add your portfolio link here**
 
 ---
 
