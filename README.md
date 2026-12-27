@@ -1,142 +1,78 @@
-# 👋 Hi, I'm Gaurav Singh
+<div align="center">
 
-### 🎓 B.Tech ECE Student | 💻 C++ | 🧠 DSA | 🌐 Web Development | 🔌 Electronics & IoT
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=160&section=header&text=Gaurav%20Singh&fontSize=50&fontAlignY=38" width="100%" alt="Gaurav Singh" />
 
-I'm a second-year **Electronics & Communication Engineering (ECE)** student interested in **software development, problem solving, electronics, and embedded systems**. I enjoy learning new technologies, solving programming problems, and building practical projects that combine software with electronics.
+### ECE Undergraduate | C++ and DSA | Web and IoT
+
+**🎯 Open to internships in software development and embedded systems**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Gauravv110197-181717?style=for-the-badge&logo=github)](https://github.com/Gauravv110197)
+
+<!-- Add your details, then delete this line and the closing line below
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/YOUR_USERNAME/)
+[![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL)
+[![Resume](https://img.shields.io/badge/Resume-View-2EA44F?style=for-the-badge)](YOUR_RESUME_LINK)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/YOUR_USERNAME/)
+[![CodeChef](https://img.shields.io/badge/CodeChef-Profile-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/YOUR_USERNAME)
+-->
+
+</div>
 
 ---
 
-## 🚀 About Me
+## 👨‍💻 About Me
 
-* 🎓 B.Tech — Electronics & Communication Engineering
-* 💻 Currently learning **C++ and Data Structures & Algorithms**
-* 🧠 Practicing problem solving on **LeetCode & CodeChef**
-* 🌐 Exploring **Web Development**
-* 🔌 Interested in **Electronics, VLSI, Digital Electronics & IoT**
-* 🤖 Exploring **Arduino, ESP8266 & ESP32**
-* 🌱 Continuously learning and improving my technical skills
-* 🎯 Goal: Become a strong software developer and problem solver
+I'm a second-year **B.Tech Electronics & Communication Engineering** student building strong foundations in **C++, data structures and algorithms**. I'm interested in work where software meets hardware, and I'm looking for an internship where I can learn from a team and contribute to real projects.
+
+---
+
+## 🚀 Projects
+
+### 💻 DSA in C++
+My solutions to data structure and algorithm problems, written to sharpen problem solving.
+
+**Tech:** C++ • [View repositories →](https://github.com/Gauravv110197?tab=repositories)
+
+<!-- Copy this block for each project, fill it in, and move it outside the comment
+### Project Name
+One line on the problem it solves.
+- What you built yourself
+- One result you can show or measure
+
+**Tech:** ... • [Code](LINK) • [Demo](LINK)
+-->
 
 ---
 
 ## 🛠️ Skills
 
-### 💻 Programming
+| Area | Skills |
+|---|---|
+| **Languages** | C++, JavaScript |
+| **Web** | HTML, CSS, JavaScript |
+| **CS Fundamentals** | DSA, OOP, Problem Solving |
+| **Electronics** | Circuit Analysis, Analog and Digital Electronics, Semiconductor Devices |
+| **Tools** | Git, GitHub, VS Code |
+| **Exploring** | VLSI, Arduino, ESP8266, ESP32 |
 
-* C++
-* JavaScript
+<div align="center">
 
-### 🌐 Web Development
+<img src="https://skillicons.dev/icons?i=cpp,js,html,css,git,github,vscode,arduino" alt="C++, JavaScript, HTML, CSS, Git, GitHub, VS Code, Arduino" />
 
-* HTML
-* CSS
-* JavaScript
-
-### 🧠 Computer Science
-
-* Data Structures & Algorithms
-* Object-Oriented Programming
-* Problem Solving
-* Basic Competitive Programming
-
-### 🔌 Electronics & ECE
-
-* Circuit Analysis
-* Digital Electronics
-* Analog Electronics
-* Digital Logic Circuits
-* Logic Gates
-* Boolean Algebra
-* Semiconductor Devices
-* Diodes & Transistors
-* VLSI
-* IC Fabrication
-
-### 🧰 Tools
-
-* Git
-* GitHub
-* VS Code
+</div>
 
 ---
 
-## 📚 Currently Learning
+## 🌱 Current Focus
 
-```text
-C++ → Data Structures → Algorithms → Problem Solving
-                         ↓
-                  Competitive Programming
-
-HTML → CSS → JavaScript → Web Development
-                         ↓
-                       Projects
-
-ECE → Digital Electronics → VLSI
-                         ↓
-              Embedded Systems → IoT
-```
+- Practicing DSA on LeetCode and CodeChef
+- Building web projects with HTML, CSS and JavaScript
+- Learning digital electronics, VLSI and embedded systems
 
 ---
 
-## 🚀 My Projects
+<div align="center">
 
-### 💻 DSA in C++
+**📫 Have an internship or project in mind? Let's connect.**
 
-A collection of my **Data Structures & Algorithms solutions written in C++**, focused on improving my problem-solving and competitive programming skills.
-
-## 🔬 ECE Interests
-
-I'm particularly interested in:
-
-* 🔌 Circuit Design
-* ⚡ Digital Logic & Logic Gates
-* 💡 Semiconductor Devices
-* 🧩 VLSI & IC Fabrication
-* 🤖 Embedded Systems
-* 📡 IoT
-* 🔧 Microcontrollers
-* 💻 Hardware + Software Integration
-
----
-
-## 🏆 Coding & Problem Solving
-
-I'm actively practicing programming problems to improve my **DSA and competitive programming skills**.
-
-### Platforms
-
-* 🟠 LeetCode
-* 🟡 CodeChef
-
-My focus is on building strong fundamentals in:
-
-**Arrays → Strings → Searching → Sorting → Linked Lists → Stack → Queue → Trees → Algorithms**
-
----
-
-## 📈 My Goals
-
-* 🚀 Become strong in Data Structures & Algorithms
-* 💻 Build real-world software projects
-* 🔌 Strengthen my ECE fundamentals
-* 🧩 Learn VLSI and embedded systems
-* 🤖 Build practical IoT projects
-* 🏆 Participate in coding contests
-* 💼 Prepare for internships
-* 🌟 Build a strong developer portfolio
-
----
-
-## 📫 Connect With Me
-
-* 🐙 GitHub: [Gauravv110197](https://github.com/Gauravv110197)
-
----
-
-## ⭐ Thanks for Visiting!
-
-I'm currently **learning, building, solving problems, and improving every day**.
-
-Feel free to explore my repositories and follow my journey as I grow as an **ECE student, programmer, and developer**.
-
-⭐ If you find something useful, consider giving the repository a star.
+</div>
