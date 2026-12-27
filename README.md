@@ -87,7 +87,6 @@ I'm learning to build web pages and apps with HTML, CSS and JavaScript.
 
 | Repository | What it is | Link |
 |---|---|---|
-| **LeetCode Problems** | My solutions to LeetCode problems | [Explore →](https://github.com/Gauravv110197/Leetcode-Problems) |
 | **All Repositories** | Everything I'm building and practicing | [Explore →](https://github.com/Gauravv110197?tab=repositories) |
 
 ---
