@@ -123,6 +123,8 @@ flowchart LR
 
 <div align="center">
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&labelColor=0D1117)](https://www.linkedin.com/in/gaurav54singh/)
+[![Email](https://img.shields.io/badge/Email-imriitikk7%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117)](mailto:imriitikk7@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-Gauravv110197-5DFFB0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Gauravv110197)
 
 <sub>⚡ Powered by curiosity, debugged with patience.</sub>
