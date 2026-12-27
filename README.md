@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Gaurav Singh, Electronics and Communication Engineering" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:0d1117&height=220&section=header&text=Gaurav%20Singh&fontSize=55&fontColor=ffffff&fontAlignY=35&desc=Electronics%20and%20Communication%20Engineering&descAlignY=57&animation=twinkling" width="100%" alt="Gaurav Singh, Electronics and Communication Engineering" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=5DFFB0&center=true&vCenter=true&width=650&lines=Designing+logic%2C+writing+code;Where+hardware+meets+software;Open+to+internships" alt="Designing logic, writing code. Open to internships." />
 
@@ -92,5 +92,7 @@ Simple building blocks, such as logic gates and transistors, combine into the pr
 [![GitHub](https://img.shields.io/badge/GitHub-Gauravv110197-5DFFB0?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/Gauravv110197)
 
 <sub>⚡ Powered by curiosity, debugged with patience.</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:14532d,100:0d1117&height=100&section=footer" width="100%" alt="" />
 
 </div>
