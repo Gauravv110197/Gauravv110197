@@ -4,12 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=5DFFB0&center=true&vCenter=true&width=650&lines=Where+hardware+meets+software;C%2B%2B+and+Data+Structures;Digital+Electronics%2C+VLSI+and+IoT;Open+to+internships" alt="Where hardware meets software. Open to internships." />
 
-![Status](https://img.shields.io/badge/STATUS-Open_to_Internships-5DFFB0?style=for-the-badge&labelColor=0D1117)
-![Branch](https://img.shields.io/badge/BRANCH-ECE-58A6FF?style=for-the-badge&labelColor=0D1117)
-![Year](https://img.shields.io/badge/YEAR-Second-F2CC60?style=for-the-badge&labelColor=0D1117)
-
-[**Profile**](#-profile) • [**Focus Areas**](#-focus-areas) • [**Skills**](#-technical-skills) • [**Projects**](#-projects) • [**Roadmap**](#-roadmap) • [**Contact**](#-contact)
-
 </div>
 
 ---
@@ -89,11 +83,24 @@ I'm learning to build web pages and apps with HTML, CSS and JavaScript.
 
 ---
 
-## 🚀 Projects
+## 📂 Repositories
 
-| Project | What it is | Link |
+| Repository | What it is | Link |
 |---|---|---|
-| **DSA in C++** | My data structure and algorithm solutions | [Explore →](https://github.com/Gauravv110197?tab=repositories) |
+| **LeetCode Problems** | My solutions to LeetCode problems | [Explore →](https://github.com/Gauravv110197/Leetcode-Problems) |
+| **All Repositories** | Everything I'm building and practicing | [Explore →](https://github.com/Gauravv110197?tab=repositories) |
+
+---
+
+## 🧠 LeetCode Problems
+
+I solve LeetCode problems to build my data structure and algorithm skills and keep my solutions in one place.
+
+<div align="center">
+
+[![LeetCode Solutions](https://img.shields.io/badge/LeetCode-View_My_Solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0D1117)](https://github.com/Gauravv110197/Leetcode-Problems)
+
+</div>
 
 ---
 
